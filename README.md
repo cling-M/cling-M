@@ -14,4 +14,6 @@
 
 [learning-way-of-golang](https://github.com/cling-M/learning-way-of-golang) — Go 学习与实践
 
+[random-lots](https://github.com/cling-M/random-lots) — 命令行抽签工具
+
 > 天行健，君子以自强不息。
