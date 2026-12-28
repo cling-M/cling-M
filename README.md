@@ -2,12 +2,6 @@
 
 天行健，君子以自强不息
 
-### 学习与探索
-
-计算机基础 / 408 · Go · Python · C++ · PowerShell
-
-关注深度学习、模型部署与推理优化，也探索 Linux、计算机网络和 MCP。
-
 ### 学习记录
 
 [408-learning](https://github.com/cling-M/408-learning) — 计算机基础与 408 学习
